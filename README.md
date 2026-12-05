@@ -22,9 +22,3 @@ This notebook models a massless test particle evolving under the gravitational i
 - Python 3.x
 - `numpy`
 - `matplotlib` (and `jupyter` / VS Code notebook support)
-
-### Running the Notebook
-1. Clone the repository:
-   ```bash
-   git clone <your-repo-url>
-   cd <your-repo-name>
