@@ -14,8 +14,6 @@ This notebook models a massless test particle evolving under the gravitational i
 - **Numerical Integrators:** Forward Euler, Leapfrog, and 4th-order Runge–Kutta (`rk4`).
 - **Simulation & Event Detection:** Time-stepping loop (`simulate()`) with configurable collision (`R_coll`) and escape (`r_esc`) stopping criteria, demonstrated on sample $30\,T$ runs at $r_0 = 3a$ across **stable** ($1.00\,v_c$), **escape** ($1.45\,v_c$), and **collision** ($v_0 = 0$) regimes.
 
-> **Note:** The notebook outline plans follow-up sections covering stability maps, numerical sensitivity/challenges, elliptical orbits, animations, and a summary. Update the sections below as those parts are completed.
-
 ## Getting Started
 
 ### Prerequisites
